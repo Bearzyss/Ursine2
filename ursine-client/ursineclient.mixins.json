@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.ursine.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftClientMixin", "KeyboardMixin", "MouseMixin", "InGameHudMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
